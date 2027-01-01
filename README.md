@@ -1,39 +1,50 @@
-# EpiSpy · Predictive Health Guardian Models
+# EpiSpy · Synthetic Research Contract
 
-Experimental companion repository containing a FastAPI prediction interface, a Streamlit UI, synthetic data and serialized machine-learning artifacts. The system explores health-risk modeling; it has not been independently clinically validated and must not be used to diagnose or predict personal medical outcomes.
+Experimental repository for reproducible **structural validation**, not a
+clinical prediction service. The historic artifact files and data are unverified
+and must not be used to diagnose, assess disease risk or guide treatment. No
+clinical prediction, model loading, training, medical recommendation, personal
+data entry, external enrichment or provider call is enabled in this review
+branch.
 
-`Python` · `FastAPI` · `Streamlit` · `LangGraph` · `scikit-learn` · `Plotly`
+## Run locally
 
-## Engineering map
-
-| Path | Role |
-| --- | --- |
-| [`api.py`](api.py) | Pydantic input schemas and FastAPI service |
-| [`agents.py`](agents.py) | Model/agent workflow |
-| [`app.py`](app.py) | Streamlit demonstration |
-| [`data.py`](data.py) | Data and model generation code |
-| [`check_models.py`](check_models.py) | Model artifact checks |
-| [`requirements.txt`](requirements.txt) | Dependencies |
-| [`test_symptoms.py`](test_symptoms.py) | Existing scenario checks |
-
-The committed sample data and model artifacts are provided for experimentation. Treat untrusted serialized model files cautiously.
-
-## Local development
-
-```bash
-python -m venv .venv
-# Activate your environment.
+Python 3.11+:
+```sh
 python -m pip install -r requirements.txt
+python research.py
+python -m pytest -q
 python api.py
 ```
 
-In a second terminal:
-```bash
-streamlit run app.py
-```
+- `GET /research/eval`: fixed synthetic development, validation and held-out
+  structural contract cases, expected/actual labels, confusion counts and stable
+  fixture digest; never an estimate of disease/model performance.
+- `GET /research/artifacts`: original Git tree metadata; no bytes are loaded.
+- `GET /health`: explicit disabled-model/provider/prediction status.
+- Old POST prediction endpoints return 410 without parsing inputs.
+- `python check_models.py` prints recorded metadata only. Optional
+  `--verify-bytes` hashes known local pickle blobs without deserializing.
+  A match establishes **byte identity only**, not safety, origin, training
+  provenance, performance or clinical validity. Verification was not run on
+  the actual committed binaries during this review.
 
-Review [`.env.example`](.env.example) and the [launch script](run.sh) for optional provider settings. Use synthetic inputs only; never submit real patient data.
+The historic code claimed 22 features but passed 24, fit preprocessing on the
+full synthetic cohort before a split, used internally computed clinical-like
+labels and emitted fallback percentages if prediction failed. Neither historical
+data origin/license nor model training metadata, integrity or clinical
+performance was independently validated. The six serialized artifacts and
+seven data files remained untouched; only Git metadata was inspected. Historical
+training/provider scripts are disconnected in this branch, with prior source
+retained in Git history. The synthetic harness validates type/order/known
+categorical flags and missing context without inventing absent features; labels
+are hand-authored contract verdicts, not patient or disease classes. The
+development, validation and held-out datasets are small, distinct contract
+fixtures rather than a clinical benchmark; no fitting or calibration occurs.
 
-## Contributing
-
-Review the implementation before proposing changes. Keep changes scoped to data generation, contracts, or reproducible model checks, include a reproducible example or validation step, and submit a pull request against the default branch. Never commit credentials or real user data.
+Production clinical deployment is explicitly out of scope. Independent clinical
+and data governance review, approved provenance and license, secure artifact
+format/training pipeline, patient privacy/security/consent, real-world evaluation
+under qualified oversight, calibration, fairness and safety review would be
+required before any clinical-facing functionality. Do not submit personal
+health data.

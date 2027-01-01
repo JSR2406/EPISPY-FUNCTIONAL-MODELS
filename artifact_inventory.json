@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "source": "repository main Git tree metadata only",
+  "artifact_execution": "disabled",
+  "data_provenance": "unverified; no dataset content accessed",
+  "artifacts": [
+    {
+      "path": "feature_scaler.pkl",
+      "bytes": 1911,
+      "git_blob_sha1": "70463174b3c5593ba87f872a41192aaea678e4aa",
+      "kind": "untrusted_pickle",
+      "status": "not_inspected_not_loaded"
+    },
+    {
+      "path": "model_cancer.pkl",
+      "bytes": 5671737,
+      "git_blob_sha1": "fe90a5c80d1a0a57bda9f59eaa64f4c721a36471",
+      "kind": "untrusted_pickle",
+      "status": "not_inspected_not_loaded"
+    },
+    {
+      "path": "model_diabetes.pkl",
+      "bytes": 5254457,
+      "git_blob_sha1": "70ed53b6f47457127d6060626d6b5c381b13e40e",
+      "kind": "untrusted_pickle",
+      "status": "not_inspected_not_loaded"
+    },
+    {
+      "path": "model_heart.pkl",
+      "bytes": 5446137,
+      "git_blob_sha1": "e70e4b10813dcf333b8e725bdf022ec35c8283ea",
+      "kind": "untrusted_pickle",
+      "status": "not_inspected_not_loaded"
+    },
+    {
+      "path": "model_hypertension.pkl",
+      "bytes": 5593977,
+      "git_blob_sha1": "d7360bc522fe1b4b93e205b80fa601c4651b14db",
+      "kind": "untrusted_pickle",
+      "status": "not_inspected_not_loaded"
+    },
+    {
+      "path": "model_rare_disease.pkl",
+      "bytes": 2292697,
+      "git_blob_sha1": "748b59964d6429d5635a2f39677133ae28cffbb5",
+      "kind": "untrusted_pickle",
+      "status": "not_inspected_not_loaded"
+    }
+  ],
+  "datasets": [
+    {
+      "path": "data/archive.zip",
+      "bytes": 1448235,
+      "git_blob_sha1": "869f1f023bb77dba83ef302e4e0a421dd3bf724d",
+      "status": "not_inspected"
+    },
+    {
+      "path": "data/diabetes-prediction-dataset.zip",
+      "bytes": 751272,
+      "git_blob_sha1": "6bdf8fde18425c8c90d3a7319f5b8f3343bf2a4b",
+      "status": "not_inspected"
+    },
+    {
+      "path": "data/diabetes_prediction_dataset.csv",
+      "bytes": 3810356,
+      "git_blob_sha1": "5e44152cb2e71aeefe282c1018340ef4f19b6d31",
+      "status": "not_inspected"
+    },
+    {
+      "path": "data/heart_disease_risk_dataset_earlymed.csv",
+      "bytes": 5390231,
+      "git_blob_sha1": "e21638f7ec64ed557f5376cefa30875b0f0fe954",
+      "status": "not_inspected"
+    },
+    {
+      "path": "data/heart_disease_risk_dataset_earlymed.xls",
+      "bytes": 8500736,
+      "git_blob_sha1": "76f16755e82c7ea815ceee221d333a1d4810dad7",
+      "status": "not_inspected"
+    },
+    {
+      "path": "synthetic_health_data.csv",
+      "bytes": 474529,
+      "git_blob_sha1": "16691880118a1623128f5ea6b6fd74995a11b146",
+      "status": "not_inspected"
+    },
+    {
+      "path": "unified_health_data.csv",
+      "bytes": 4531618,
+      "git_blob_sha1": "fa64de44d96f0b3ea785bead1835186e2650e2b7",
+      "status": "not_inspected"
+    }
+  ],
+  "source_commit": "f131e2948f3f777aa8042f2e524ab46d0479bdaa",
+  "source_tree": "b1bfccaa017d814cae348eb856926283872fe7c0"
+}
